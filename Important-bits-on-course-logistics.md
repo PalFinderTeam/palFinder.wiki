@@ -1,5 +1,5 @@
 
-* We will meet for every sprint meeting at the same location (BC333) and time (x:15)
+* We will meet for every sprint meeting at the same location (BC333) and time (10:15)
 * We ask for 8h/week of work per person, including meetings/code reviews, you will estimate how long tasks take to plan their week. It’s totally normal that time estimates will be off at first, you will get better.
 * All code work includes tests, e.g. a five-hour task means some part of those five hours will be spent writing tests.
 * We grade based on “did you do a reasonable amount of work”. There is no need to work 20h and kill yourself if their task turns out to be way more difficult than estimated. But you also cannot pass just by doing very easy tasks and claiming it took 8h.
