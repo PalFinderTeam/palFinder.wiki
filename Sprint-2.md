@@ -22,7 +22,7 @@ I finished what I was planning to do, but will continue this user related featur
 
 ## Louca (Scrum Master)
 
-I managed to implement the google login, even though some functions used are marked as deprecated. This could be part of a futur sprint. Both the firebase setup and google login took more time than I thought, and I couldn't completed the test for thoses tasks. This will be reported onto the next sprint.
+I managed to implement the google login, even though some functions used are marked as deprecated. This could be part of a futur sprint. Both the firebase setup and google login took more time than I thought, and I couldn't complete the tests for thoses tasks. This will be reported onto the next sprint.
 
 Globally, I underestimated the time needed for the tasks I chose, and I will be more careful in the next sprints to evaluate the amount of worked needed.
 
