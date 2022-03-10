@@ -12,6 +12,8 @@ But in the end I was still able to achieve my main task and provide a usable lis
 
 I worked on the Meetup Class and the Meetup creation Activity. I added Fragments to ask the user a date and time. I have a few issue with what time class to use due to the API level of the project, but this is solved know since we can change the min API.
 
+Later on, I fixed my problem with the Date and finished the Meetup Creation & Meetup View. But there are missing a lot a feature due to the dependency to other modules.
+
 ## Daniel
 
 I worked on the class that will hold information on a user, and injected this information in a profile page that I’ve design. I had specific trouble with finding the right class for dates, because the min API didn’t allow advanced time classes. So I had to use a deprecated one
