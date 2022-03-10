@@ -27,6 +27,7 @@ I managed to implement the google login, even though some functions used are mar
 Globally, I underestimated the time needed for the tasks I chose, and I will be more careful in the next sprints to evaluate the amount of worked needed.
 
 ## Patrick
+I had to spend some time at the beginning to learn some Kotlin basics because it was the first time I used it. I also had to learn how work the Google Map API. I managed to implement it but I spent lot of time trying to understand how to test with the API without really managing to do it. Creating the Map Activity took very little time because it is automated. Completing the test for the map will be reported onto the next sprint. Next time I will start first by reading the docs then trying to implement it and not to try to do both at the same time.
 
 ## Zacharie
 I tried to follow android's best practice in term of app structure, which forces me to read quite a lot of documentation but I still ended up implementing the features in a reasonable amount of time, and learned some useful things along the way.
