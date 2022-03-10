@@ -34,4 +34,7 @@ I tried to follow android's best practice in term of app structure, which forces
 Following this architecture also made testing much harder (impossible) which lead most of my code in an untested state.
 Unfortunately I also encountered a nasty bug in Jacoco that broke the whole ci pipeline, and I had to spend quite some time fixing it since it could not be postponed to the next sprint. This made me exceed the time estimates, but these kind of bugs should be quite extraordinary and should not be too much present during next sprints.
 Overall I will try to keep the same workflow for the next sprint and hopefully won't have weird bug along the way.
+
 ## Overall team
+
+Concerning the attributed tasks at the beginning of the sprint, all but 1 task (filtering list) could be implemented. The team struggled with the testing part and we had too postpone some test implementation for the next sprint. Overall, the team underestimated the test/architecture challenges. The communication could be improved, especially during the early phase of the sprint, when attributing tasks and reviewing the code (make earlier draft even if incomplete).
