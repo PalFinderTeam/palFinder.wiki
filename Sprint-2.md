@@ -29,5 +29,8 @@ Globally, I underestimated the time needed for the tasks I chose, and I will be 
 ## Patrick
 
 ## Zacharie
-
+I tried to follow android's best practice in term of app structure, which forces me to read quite a lot of documentation but I still ended up implementing the features in a reasonable amount of time, and learned some useful things along the way.
+Following this architecture also made testing much harder (impossible) which lead most of my code in an untested state.
+Unfortunately I also encountered a nasty bug in Jacoco that broke the whole ci pipeline, and I had to spend quite some time fixing it since it could not be postponed to the next sprint. This made me exceed the time estimates, but these kind of bugs should be quite extraordinary and should not be too much present during next sprints.
+Overall I will try to keep the same workflow for the next sprint and hopefully won't have weird bug along the way.
 ## Overall team
