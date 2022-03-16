@@ -8,13 +8,15 @@ This sprint was overall better than the last one for me. I understand better how
 
 
 ## Daniel
+This week I completed/fixed the PrettyTime class, and worked on the images downloading to further complete the user profile story. However these functionalities will be good in other cases as well, as I went over them twice and made them as robust and flexible as possible.
+Nonetheless I underestimated the time it took to implement the image downloader as I had a lot of issues that contain deprecated fixes, it took time to find what I was looking for. Thus, I will have to postpone the profile setup to the next sprint.
 
 ## Louca
 
 ## Patrick
 
 ## Zacharie (Scrum Master)
-The sprint went well, one task was a bit bigger than expected, but the other one is closely related and should be done quickly next sprint. On small issue for the one reviewing my code, was that it contains more than a thousand new lines, I will try to split things in smaller PR next time.
+The sprint went well, one task was a bit bigger than expected (DB interaction for meetups), but the other one is closely related and should be done quickly next sprint. On small issue for the one reviewing my code, was that it contains more than a thousand new lines, I will try to split things in smaller PR next time.
 
 
 ## Overall team
