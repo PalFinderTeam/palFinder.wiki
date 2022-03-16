@@ -1,0 +1,21 @@
+# Summary
+
+Each member (in alphabetical order) writes a few sentences about any problems they encountered in terms of process, what they should have done instead, and how they will improve in the future. No low-level details.
+
+## Antoine
+This sprint was overall better than the last one for me. I understand better how the whole project fit together. I have had nevertheless difficulties with small bugs that took me a long time to solve, so I have not been able to completely fulfill my last task"
+## Christian
+
+
+## Daniel
+
+## Louca
+
+## Patrick
+
+## Zacharie (Scrum Master)
+The sprint went well, one task was a bit bigger than expected, but the other one is closely related and should be done quickly next sprint. On small issue for the one reviewing my code, was that it contains more than a thousand new lines, I will try to split things in smaller PR next time.
+
+
+## Overall team
+Most features for this sprint were implemented or at least partially implemented. Testing and coverage greatly improved, but we also noticed that some part of the code are almost untestable, but this should not be too much of a problem over time. Also some tasks overlapped a little bit, resulting in a few conflicts and code rewrite, we should maybe better split next time.
