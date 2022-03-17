@@ -23,4 +23,4 @@ The sprint went well, one task was a bit bigger than expected (DB interaction fo
 
 
 ## Overall team
-Most features for this sprint were implemented or at least partially implemented. Testing and coverage greatly improved, but we also noticed that some part of the code are almost untestable, but this should not be too much of a problem over time. Also some tasks overlapped a little bit, resulting in a few conflicts and code rewrite, we should maybe better split next time.
+Most features for this sprint were implemented or at least partially implemented. Testing and coverage greatly improved, but we also noticed that some part of the code are almost untestable, but this should not be too much of a problem over time. Also some tasks overlapped a little bit, resulting in a few conflicts and code rewrite, we should maybe better split next time. We also got some dependencies conflict at the end and we realized that some were completely outdated, but now everything seems to be in order.
