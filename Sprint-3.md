@@ -14,6 +14,7 @@ Nonetheless I underestimated the time it took to implement the image downloader 
 ## Louca
 
 ## Patrick
+I implemented the utils function for the map and tests for them but understanding mockito took me a bit too long so i didn't manage to do my last task (implementing a little features). My time estimate was better than last week but still a little bit off.
 
 ## Zacharie (Scrum Master)
 The sprint went well, one task was a bit bigger than expected (DB interaction for meetups), but the other one is closely related and should be done quickly next sprint. On small issue for the one reviewing my code, was that it contains more than a thousand new lines, I will try to split things in smaller PR next time.
