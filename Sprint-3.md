@@ -14,6 +14,7 @@ This week I completed/fixed the PrettyTime class, and worked on the images downl
 Nonetheless I underestimated the time it took to implement the image downloader as I had a lot of issues that contain deprecated fixes, it took time to find what I was looking for. Thus, I will have to postpone the profile setup to the next sprint.
 
 ## Louca
+I fixed the problem with the google sign in and added the one tap password feature. I also enabled password-email sign in and linked this with the one tap feature. I tried to set up the tests for the log in but noticed that because most functions are private, it makes it extremly difficult to set up those tests. I spent a lot of time trying to make it work but could succeeded. I managd to finish 2 of the three chosen tasks wihtin the allocated time for this week.
 
 ## Patrick
 I implemented the utils function for the map and tests for them but understanding mockito took me a bit too long so i didn't manage to do my last task (implementing a little features). My time estimate was better than last week but still a little bit off.
