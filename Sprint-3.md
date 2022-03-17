@@ -3,7 +3,7 @@
 Each member (in alphabetical order) writes a few sentences about any problems they encountered in terms of process, what they should have done instead, and how they will improve in the future. No low-level details.
 
 ## Antoine
-This sprint was overall better than the last one for me. I understand better how the whole project fit together. I have had nevertheless difficulties with small bugs that took me a long time to solve, so I have not been able to completely fulfill my last task
+This sprint was overall better than the last one for me. I understand better how the whole project fit together. I have had nevertheless difficulties with small bugs that took me a long time to solve, so I have not been able to completely fulfill my last task.
 
 ## Christian
 This Sprint I added the tags to the meetup creation and view. I also added the location selection to the map and I improve the meetup view and creation. I also some utils function. I had some issue testing the maps.
