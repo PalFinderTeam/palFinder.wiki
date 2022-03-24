@@ -3,6 +3,7 @@
 Each member (in alphabetical order) writes a few sentences about any problems they encountered in terms of process, what they should have done instead, and how they will improve in the future. No low-level details.
 
 ## Antoine (Scrum master)
+For this sprint I worked mainly on some debugging and refactoring of the code. I managed my time a little better than the last weeks, reaching my estimates. I could have made a few more tests, but I otherwise it was a good week.
 
 ## Christian
 This sprint I work on the navigation and the chat ui. I did not really undercounter major problem this sprint. However the chat UI still need to be improved a bit.
