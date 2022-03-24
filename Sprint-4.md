@@ -10,7 +10,7 @@ This sprint I work on the navigation and the chat ui. I did not really undercoun
 
 
 ## Daniel
-
+I worked on adding a description field for the user, made the whole UI more concise and responsive, and created the design of the user info settings page. I've managed to properly spread the tasks in terms of timing: the base of these two features are ready, and are still something that I will extend on during the next week, to further add necessary features. However I've still been having a hard time testing the images.
 
 ## Louca
 
