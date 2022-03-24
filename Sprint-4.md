@@ -13,7 +13,7 @@ This sprint I work on the navigation and the chat ui. I did not really undercoun
 I worked on adding a description field for the user, made the whole UI more concise and responsive, and created the design of the user info settings page. I've managed to properly spread the tasks in terms of timing: the base of these two features are ready, and are still something that I will extend on during the next week, to further add necessary features. However I've still been having a hard time testing the images.
 
 ## Louca
-
+This sprint, I focused on the creation of icons that will be used in the app. I designed SVG files using Inkscape 
 
 ## Patrick
 This sprint I added a fetcher to the map. I'm a lot more precise for the time when I make small, precise task but I still underestimate time spent on debugging my code. I've met many problems when doing my tests and some will take lots of time to resolve so it will be done next sprint.
