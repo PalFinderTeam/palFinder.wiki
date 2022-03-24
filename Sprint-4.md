@@ -5,7 +5,7 @@ Each member (in alphabetical order) writes a few sentences about any problems th
 ## Antoine (Scrum master)
 
 ## Christian
-
+This sprint I work on the navigation and the chat ui. I did not really undercounter major problem this sprint. However the chat UI still need to be improved a bit.
 
 
 ## Daniel
