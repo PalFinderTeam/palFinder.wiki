@@ -16,6 +16,7 @@ I worked on adding a description field for the user, made the whole UI more conc
 
 
 ## Patrick
+This sprint I added a fetcher to the map. I'm a lot more precise for the time when I make small, precise task but I still underestimate time spent on debugging my code. I've met many problems when doing my tests and some will take lots of time to resolve so it will be done next sprint.
 
 
 ## Zacharie
@@ -24,4 +25,3 @@ Also I was assigned a bug fix this week, but I realized it wasn't exactly a bug 
 
 
 ## Overall team
-All of the features projected for this Sprint have been implemented but for the tests. We are still struggling to understand how to test some of the parts, especially the Map and the ImageFetcher. We were able to split the tasks more efficiently between us than last sprint. 
