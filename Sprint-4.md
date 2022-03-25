@@ -25,3 +25,4 @@ Also I was assigned a bug fix this week, but I realized it wasn't exactly a bug 
 
 
 ## Overall team
+Our team has been able to complete nearly all the tasks projected for this week. We still have some problems with the testing but it is improving, and we project to reach 80% code coverage for the end of the next sprint. There were also small problems with the repartition of the work, but they were solved quickly.
