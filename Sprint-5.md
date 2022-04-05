@@ -7,7 +7,9 @@ Each member (in alphabetical order) writes a few sentences about any problems th
 ## Christian
 
 ## Daniel (Scrum Master)
-
+Upcoming spring:
+- Change Meetup image from string to imageInstance to avoid image redownload
+- Show activity style upcoming, style currently active, ended
 ## Louca
 
 ## Patrick
