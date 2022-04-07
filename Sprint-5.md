@@ -11,7 +11,9 @@ For this sprint I added a lot of tests, fix some bugs, I added a generic cache &
 
 ## Daniel (Scrum Master)
 For this sprint I’ve finished the `show more` for the user profile description. I made the fully working user settings page, which also works as a create account activity. I’ve redesigned the meetup lists and finished binding the remaining unbinded information that was still not properly shown. In the next sprint I will continue working on displaying the activities in the profile and add more time for it to make it work well. Also, I’d like to optimize a few things in the displaying of the meetup list in the future sprints.
+
 ## Louca
+I tried to make tests for the `LoginActivity` but had a problem with the oneTap display, and could not find a way around, rendering the testing impossible so far. I moved on to removing some redundant fucntions for the `LoginActivity`. I also created the `SettingActivity`, which would allow the user to change the colors amongst other things, but realised that our current implement do not allow runtime changes. In the next sprint, I will tackle this problem and find a way around it. 
 
 ## Patrick
 For this sprint, I still underestimated the debug time of my implementations a little but it gets better. I also took less time that estimated for a task by using what was implemented in this sprint by someone else.
