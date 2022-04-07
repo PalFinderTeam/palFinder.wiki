@@ -6,6 +6,8 @@ Each member (in alphabetical order) writes a few sentences about any problems th
 For this sprint I was able to fulfill nearly all my tasks for this week, but I underestimated a bit the time testing and understanding wy tests do not work will take. Only one little task remained half-finished, I will do it next week.
 
 ## Christian
+For this sprint I had a lot of small tasks and a few big one. I underestimated and overestimated the time for some of my task. Testing was a bit easier this sprint. 
+For this sprint I added a lot of tests, fix some bugs, I added a generic cache & a notification system.
 
 ## Daniel (Scrum Master)
 For this sprint I’ve finished the show more for the user profile description. I made the fully working user settings page, which also works as a create account activity. I’ve redesigned the meetup lists and finished binding the remaining unbinded information that was still not properly shown. I’ve started also displaying meetups on the profile page but needs to be further developed. Also, I’d like to optimize a few things in the displaying of the meetup list in the future sprints.
