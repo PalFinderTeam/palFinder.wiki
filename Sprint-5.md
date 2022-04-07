@@ -3,6 +3,7 @@
 Each member (in alphabetical order) writes a few sentences about any problems they encountered in terms of process, what they should have done instead, and how they will improve in the future. No low-level details.
 
 ## Antoine
+For this sprint I was able to fulfill nearly all my tasks for this week, but I underestimated a bit the time testing and understanding wy tests do not work will take. Only one little task remained half-finished, I will do it next week.
 
 ## Christian
 
