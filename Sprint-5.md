@@ -16,3 +16,6 @@ For this sprint I’ve finished the show more for the user profile description. 
 ## Zacharie
 
 ## Overall team
+Due to some previous communication concerns we decided to keep a small log of the standup meetings: after the meeting we write down in a document the things that we implemented, the files we touched. This helped some of us a lot as there were a few members who were not able to attend a standup meeting, or those who just wanted to go back and refresh their memory on what files everyone touched. So we’ll keep keeping track of what’s said orally. The overall communication between team members was also enhanced.
+
+We’ve managed to reach the 80% threshold as planned. Also, switching to the 2 weeks sprints seem to have worked out and most of us were able to properly predict the time and layout the tasks ahead of time correctly. We will gladly keep this format for the remaining weeks of the project
