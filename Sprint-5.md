@@ -8,9 +8,7 @@ For this sprint I was able to fulfill nearly all my tasks for this week, but I u
 ## Christian
 
 ## Daniel (Scrum Master)
-Upcoming spring:
-- Change Meetup image from string to imageInstance to avoid image redownload
-- Show activity style upcoming, style currently active, ended
+For this sprint I’ve finished the show more for the user profile description. I made the fully working user settings page, which also works as a create account activity. I’ve redesigned the meetup lists and finished binding the remaining unbounded information that was still not properly shown. I’ve started also displaying meetups on the profile page but needs to be further developed. Also, I’d like to optimize a few things in the displaying of the meetup list in the future sprints.
 ## Louca
 
 ## Patrick
