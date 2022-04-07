@@ -14,6 +14,7 @@ For this sprint I’ve finished the `show more` for the user profile description
 ## Louca
 
 ## Patrick
+For this sprint, I still underestimated the debug time of my implementations a little but it gets better. I also took less time that estimated for a task by using what was implemented in this sprint by someone else.
 
 ## Zacharie
 I successfully finished most of my tasks, and improve a bit the overall coverage. My last task was to think of the flow of the app and maybe use the navigation component, and split most of our app into fragments, as it is the recommended, by google, way of buildings app today. Sadly, while it simplifies certain things it does not really integrate well with what we've done so far, therefore I decided to not merge this last part of the work, for reference it is in the branch feature/animation-transition. Some of it, the conversion of certain activities in fragment, might be reused for the next sprint.
