@@ -14,6 +14,7 @@ For this sprint I’ve finished the show more for the user profile description. 
 ## Patrick
 
 ## Zacharie
+I successfully finished most of my tasks, and improve a bit the overall coverage. My last task was to think of the flow of the app and maybe use the navigation component, and split most of our app into fragments, as it is the recommended, by google, way of buildings app today. Sadly, while it simplifies certain things it does not really integrate well with what we've done so far, therefore I decided to not merge this last part of the work, for reference it is in the branch feature/animation-transition. Some of it, the conversion of certain activities in fragment, might be reused for the next sprint.
 
 ## Overall team
 Due to some previous communication concerns we decided to keep a small log of the standup meetings: after the meeting we write down in a document the things that we implemented, the files we touched. This helped some of us a lot as there were a few members who were not able to attend a standup meeting, or those who just wanted to go back and refresh their memory on what files everyone touched. So we’ll keep keeping track of what’s said orally. The overall communication between team members was also enhanced.
