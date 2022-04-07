@@ -10,7 +10,7 @@ For this sprint I had a lot of small tasks and a few big one. I underestimated a
 For this sprint I added a lot of tests, fix some bugs, I added a generic cache & a notification system.
 
 ## Daniel (Scrum Master)
-For this sprint I’ve finished the show more for the user profile description. I made the fully working user settings page, which also works as a create account activity. I’ve redesigned the meetup lists and finished binding the remaining unbinded information that was still not properly shown. I’ve started also displaying meetups on the profile page but needs to be further developed. Also, I’d like to optimize a few things in the displaying of the meetup list in the future sprints.
+For this sprint I’ve finished the show more for the user profile description. I made the fully working user settings page, which also works as a create account activity. I’ve redesigned the meetup lists and finished binding the remaining unbinded information that was still not properly shown. In the next sprint I will continue working on displaying the activities in the profile and add more time for it to make it work well. Also, I’d like to optimize a few things in the displaying of the meetup list in the future sprints.
 ## Louca
 
 ## Patrick
