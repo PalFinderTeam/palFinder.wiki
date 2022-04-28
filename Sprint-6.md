@@ -13,6 +13,8 @@ Each member (in alphabetical order) writes a few sentences about any problems th
 ## Patrick (Scrum Master)
 
 ## Zacharie
-
+I could implement my features in a reasonable amount of time, especially the navigation, which was a big part but went fairly smoothly.
+One peculiar thing is that I forgot what one of my task was (fix meetup location), I therefore fixed other important bugs in the app.
+I also took the time to try the app on a real phone for the first time, which was useful to detect and report many bugs.
 
 ## Overall team
