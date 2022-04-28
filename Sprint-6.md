@@ -24,3 +24,4 @@ One peculiar thing is that I forgot what one of my task was (fix meetup location
 I also took the time to try the app on a real phone for the first time, which was useful to detect and report many bugs.
 
 ## Overall team
+The sprint went well, because of multiple midterms for everyone, less than usual has been done before the break but everyone managed to catch up during the break. We lose lot of time because the test on the CI takes a lot of time and sometimes timeout. We didn't manage to do all the tasks and discovered lots of bug to fix for next sprint. 
