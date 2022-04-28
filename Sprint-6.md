@@ -6,6 +6,7 @@ Each member (in alphabetical order) writes a few sentences about any problems th
 Overall this sprint went well for me : I disconnected a bit from the project during holidays but I have been able to reconnect quite easily. I have a bit underestimated and overestimated some tasks, but at the end my time share is good.
 
 ## Christian
+This week I worked on the notification service that look for notification to send. This task took me way more time than I thought but I was still able to finish it. I also work on caches and I no issue with it except the fact that the interface was not uniform. I also tried to work on small link that would open the app with the correct context but it require to buy the web domain.
 
 ## Daniel 
 During this sprint, I did half of design cleaning ups, made sure the app is user friendly and intuitive to use. This was the Create Meetup, View Meetup, finished the profile redesign. This is still not finished as it is a huge task, and will be continued in the next sprint. The other half was displaying the user last meetups on the profile: I took the opportunity to clean up the Meetup adapter so that it is easily usable now. I also fixed a bug where images kept reloading, so I had to change the Meetup class as well.
