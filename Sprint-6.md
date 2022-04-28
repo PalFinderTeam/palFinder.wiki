@@ -3,6 +3,7 @@
 Each member (in alphabetical order) writes a few sentences about any problems they encountered in terms of process, what they should have done instead, and how they will improve in the future. No low-level details.
 
 ## Antoine
+Overall this sprint went well for me : I disconnected a bit from the project during holidays but I have been able to reconnect quite easily. I have a bit underestimated and overestimated some tasks, but at the end my time share is good.
 
 ## Christian
 
