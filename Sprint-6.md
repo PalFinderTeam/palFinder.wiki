@@ -13,6 +13,7 @@ During this sprint, I did half of design cleaning ups, made sure the app is user
 
 
 ## Louca
+Due to unforseen events, I could not manage to finish all my tasks. However, I set up the colors changement in the settings page and added a temporary color scheme. I designed also the first draft of the logo and set it up for all occurrences needed (app icon, notifications, app store,...)
 
 ## Patrick (Scrum Master)
 During this sprint, I managed to finish my task. I haven't really done more than 2-3 hours during the first week of the sprint but the break let me catch up without adding any load. I underestimated the time need for one of my task, but the estimates was more precise for the others.
