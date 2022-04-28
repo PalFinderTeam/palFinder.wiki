@@ -14,6 +14,7 @@ During this sprint, I did half of design cleaning ups, made sure the app is user
 ## Louca
 
 ## Patrick (Scrum Master)
+During this sprint, I managed to finish my task. I haven't really done more than 2-3 hours during the first week of the sprint but the break let me catch up without adding any load. I underestimated the time need for one of my task, but the estimates was more precise for the others.
 
 ## Zacharie
 I could implement my features in a reasonable amount of time, especially the navigation, which was a big part but went fairly smoothly.
