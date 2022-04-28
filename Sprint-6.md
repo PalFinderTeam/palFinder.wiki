@@ -8,6 +8,8 @@ Overall this sprint went well for me : I disconnected a bit from the project dur
 ## Christian
 
 ## Daniel 
+During this sprint, I did half of design cleaning ups, made sure the app is user friendly and intuitive to use. This was the Create Meetup, View Meetup, finished the profile redesign. This is still not finished as it is a huge task, and will be continued in the next sprint. The other half was displaying the user last meetups on the profile: I took the opportunity to clean up the Meetup adapter so that it is easily usable now. I also fixed a bug where images kept reloading, so I had to change the Meetup class as well.
+
 
 ## Louca
 
