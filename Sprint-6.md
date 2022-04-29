@@ -20,7 +20,7 @@ During this sprint, I managed to finish my task. I haven't really done more than
 
 ## Zacharie
 I could implement my features in a reasonable amount of time, especially the navigation, which was a big part but went fairly smoothly.
-One peculiar thing is that I forgot what one of my task was (fix meetup location), I therefore fixed other important bugs in the app.
+One peculiar thing is that I forgot what one of my task was (fix meetup location), but after looking more carefully, it seems this was fixed by the refactor of the meetupList that I did for another task. I therefore fixed other important bugs in the app, instead.
 I also took the time to try the app on a real phone for the first time, which was useful to detect and report many bugs.
 
 ## Overall team
