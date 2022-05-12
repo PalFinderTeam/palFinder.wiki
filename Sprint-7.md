@@ -4,6 +4,8 @@ Each member (in alphabetical order) writes a few sentences about any problems th
 
 ## Antoine
 
+Overall that sprint went well for me. I only had some problems understanding of the qrcode system works, and also struggled to test it. For the rest my estimation was a bit wrong, but my total hours reaches the target.
+
 ## Christian (Scrum Master)
 
 ## Daniel 
