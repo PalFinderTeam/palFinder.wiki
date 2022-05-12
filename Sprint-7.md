@@ -7,6 +7,7 @@ Each member (in alphabetical order) writes a few sentences about any problems th
 Overall that sprint went well for me. I only had some problems understanding of the qrcode system works, and also struggled to test it. For the rest my estimation was a bit wrong, but my total hours reaches the target.
 
 ## Christian (Scrum Master)
+This sprint went pretty well. I refactored the MeetupRepository and ProfileService. I also added some more tests and a few minor features. My time estimate were pretty accurate this sprint.
 
 ## Daniel 
 
