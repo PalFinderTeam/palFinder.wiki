@@ -18,7 +18,7 @@ I got the timing correctly, I've mostly worked on much needed design elements, w
 I underestimated a little the time for my tasks so I didn't manage to correct all bugs. There is still one to do that I will do next sprint. Otherwise the sprint went well. 
 
 ## Zacharie
-
+My time estimates were mostly right, except for one task (fix navigation) that was supposed to be really short (30 min) but is actually quite more complex, I therefore moved it for the next sprint. Also one of my feature (blocking other users) while working, is a little bit weird in term of UX, I will also improve it next sprint. Otherwise everything was fine.
 
 ## Overall team
 This sprint went pretty well. We managed to implement QR Code feature and fix a lot of bugs. There are still some over/under-estimate of time.
