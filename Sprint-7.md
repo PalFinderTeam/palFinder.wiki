@@ -4,13 +4,13 @@ Each member (in alphabetical order) writes a few sentences about any problems th
 
 ## Antoine
 
-## Christian
+## Christian (Scrum Master)
 
 ## Daniel 
 
 ## Louca
 
-## Patrick (Scrum Master)
+## Patrick
 
 ## Zacharie
 
