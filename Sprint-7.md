@@ -20,4 +20,4 @@ I underestimated a little the time for my tasks so I didn't manage to correct al
 
 
 ## Overall team
-This sprint went pretty well. We managed to implement QR Code feature. There are still some over/under-estimate of time.
+This sprint went pretty well. We managed to implement QR Code feature and fix a lot of bugs. There are still some over/under-estimate of time.
