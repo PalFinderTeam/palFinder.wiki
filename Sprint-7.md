@@ -10,6 +10,7 @@ Overall that sprint went well for me. I only had some problems understanding of 
 This sprint went pretty well. I refactored the MeetupRepository and ProfileService. I also added some more tests and a few minor features. My time estimate were pretty accurate this sprint.
 
 ## Daniel 
+I got the timing correctly, I've mostly worked on much needed design elements, while cleaning up a bit of the Kotlin code as well. I did a lot of conceptual discussion with other team members as well. I've added some tests and took note of bugs that could be fixed in the upcoming sprint.
 
 ## Louca
 
