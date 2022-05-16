@@ -13,6 +13,7 @@ This sprint went pretty well. I refactored the MeetupRepository and ProfileServi
 I got the timing correctly, I've mostly worked on much needed design elements, while cleaning up a bit of the Kotlin code as well. I did a lot of conceptual discussion with other team members as well. I've added some tests and took note of bugs that could be fixed in the upcoming sprint.
 
 ## Louca
+Implementation of the QR code, reading and generating. Also fixed the color schemes across the app
 
 ## Patrick
 I underestimated a little the time for my tasks so I didn't manage to correct all bugs. There is still one to do that I will do next sprint. Otherwise the sprint went well. 
