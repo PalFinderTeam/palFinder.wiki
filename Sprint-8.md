@@ -5,6 +5,7 @@ Each member (in alphabetical order) writes a few sentences about any problems th
 ## Antoine
 
 ## Christian
+During this sprint I work on some refactor & some bug fixes. My time estimate for the bug fixes were quite accurate however my refactor somehow break some tests which cost my a bit more of time then expected.
 
 ## Daniel 
 
