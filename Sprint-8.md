@@ -14,6 +14,7 @@ During this sprint I work on some refactor & some bug fixes. My time estimate fo
 ## Patrick
 
 ## Zacharie (Scrum Master)
+I mostly add a small feature and fixed some bugs, my time estimate were mostly correct except that a few bugs were easier to figure out and fix, which is normal since predicting how much time fixing a bug will take is generally hard. Overall everything went smoothly.
 
 ## Overall team
 This sprint went well, we implemented only a few small features to focus more on bugs, the app look, and improving the code. It now feels like we all know well the code base and can improve the project without any issues.
