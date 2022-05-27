@@ -3,6 +3,7 @@
 Each member (in alphabetical order) writes a few sentences about any problems they encountered in terms of process, what they should have done instead, and how they will improve in the future. No low-level details.
 
 ## Antoine
+That sprint went well for me ! I was primarily focused on refactoring and reworking some code and I also implemented a small feature, which took me less time than expected. But overall my actual worked time is quiet good.
 
 ## Christian
 During this sprint I work on some refactor & some bug fixes. My time estimate for the bug fixes were quite accurate however my refactor somehow break some tests which cost my a bit more of time then expected.
