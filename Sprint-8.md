@@ -9,6 +9,7 @@ That sprint went well for me ! I was primarily focused on refactoring and rework
 During this sprint I work on some refactor & some bug fixes. My time estimate for the bug fixes were quite accurate however my refactor somehow break some tests which cost my a bit more of time then expected.
 
 ## Daniel 
+I fixed bugs from the last sprint. I've also changed design elements to help the general flow of the app feel more complete and increasingly less than a quick mock-up, whic required some refactoring. I also started working on the video but for most of it, it was conceptual work. The time estimations were pretty accurate
 
 ## Louca
 
