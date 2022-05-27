@@ -12,6 +12,7 @@ During this sprint I work on some refactor & some bug fixes. My time estimate fo
 I fixed bugs from the last sprint. I've also changed design elements to help the general flow of the app feel more complete and increasingly less than a quick mock-up, whic required some refactoring. I also started working on the video but for most of it, it was conceptual work. The time estimations were pretty accurate
 
 ## Louca
+I focused on the video making during the entire sprint. All the shots and some transisiton and effects are done, there is only the usic and text  missing. 
 
 ## Patrick
 I mostly résolves bugs and add small features. I still estimate wrongly time taken to resolve bugs, but it get more accurate. Otherwise the sprint went well.
