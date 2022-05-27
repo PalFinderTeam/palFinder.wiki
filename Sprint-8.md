@@ -13,6 +13,7 @@ During this sprint I work on some refactor & some bug fixes. My time estimate fo
 ## Louca
 
 ## Patrick
+I mostly résolves bugs and add small features. I still estimate wrongly time taken to resolve bugs, but it get more accurate. Otherwise the sprint went well.
 
 ## Zacharie (Scrum Master)
 I mostly add a small feature and fixed some bugs, my time estimate were mostly correct except that a few bugs were easier to figure out and fix, which is normal since predicting how much time fixing a bug will take is generally hard. Overall everything went smoothly.
